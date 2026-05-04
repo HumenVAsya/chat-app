@@ -1,0 +1,252 @@
+{
+  "c_001": [
+    {
+      "_id": "m_001",
+      "chat": "c_001",
+      "sender": { "_id": "u_001", "name": "Alex Morgan", "email": "alex.morgan@email.com", "avatar": "https://i.pravatar.cc/150?u=alex_morgan" },
+      "text": "Hey Samira! How's the sprint going?",
+      "createdAt": "2026-05-04T04:30:00.000Z",
+      "updatedAt": "2026-05-04T04:30:00.000Z"
+    },
+    {
+      "_id": "m_002",
+      "chat": "c_001",
+      "sender": { "_id": "u_002", "name": "Samira Patel", "email": "samira.patel@email.com", "avatar": "https://i.pravatar.cc/150?u=samira_patel" },
+      "text": "Going well! Almost done with the auth module 🔐",
+      "createdAt": "2026-05-04T04:35:00.000Z",
+      "updatedAt": "2026-05-04T04:35:00.000Z"
+    },
+    {
+      "_id": "m_003",
+      "chat": "c_001",
+      "sender": { "_id": "u_001", "name": "Alex Morgan", "email": "alex.morgan@email.com", "avatar": "https://i.pravatar.cc/150?u=alex_morgan" },
+      "text": "Nice! I finished the API integration on my end. Want to do a quick sync tomorrow?",
+      "createdAt": "2026-05-04T04:40:00.000Z",
+      "updatedAt": "2026-05-04T04:40:00.000Z"
+    },
+    {
+      "_id": "m_004",
+      "chat": "c_001",
+      "sender": { "_id": "u_002", "name": "Samira Patel", "email": "samira.patel@email.com", "avatar": "https://i.pravatar.cc/150?u=samira_patel" },
+      "text": "Absolutely! 10am works for you?",
+      "createdAt": "2026-05-04T04:45:00.000Z",
+      "updatedAt": "2026-05-04T04:45:00.000Z"
+    },
+    {
+      "_id": "m_005",
+      "chat": "c_001",
+      "sender": { "_id": "u_001", "name": "Alex Morgan", "email": "alex.morgan@email.com", "avatar": "https://i.pravatar.cc/150?u=alex_morgan" },
+      "text": "Perfect, 10am it is 👍",
+      "createdAt": "2026-05-04T04:50:00.000Z",
+      "updatedAt": "2026-05-04T04:50:00.000Z"
+    },
+    {
+      "_id": "m_006",
+      "chat": "c_001",
+      "sender": { "_id": "u_002", "name": "Samira Patel", "email": "samira.patel@email.com", "avatar": "https://i.pravatar.cc/150?u=samira_patel" },
+      "text": "Sounds great, let's sync tomorrow morning 🙌",
+      "createdAt": "2026-05-04T04:55:00.000Z",
+      "updatedAt": "2026-05-04T04:55:00.000Z"
+    }
+  ],
+  "c_002": [
+    {
+      "_id": "m_007",
+      "chat": "c_002",
+      "sender": { "_id": "u_003", "name": "Jordan Lee", "email": "jordan.lee@email.com", "avatar": "https://i.pravatar.cc/150?u=jordan_lee" },
+      "text": "Hey, have you seen the new Figma updates?",
+      "createdAt": "2026-05-04T02:00:00.000Z",
+      "updatedAt": "2026-05-04T02:00:00.000Z"
+    },
+    {
+      "_id": "m_008",
+      "chat": "c_002",
+      "sender": { "_id": "u_001", "name": "Alex Morgan", "email": "alex.morgan@email.com", "avatar": "https://i.pravatar.cc/150?u=alex_morgan" },
+      "text": "Not yet, I'll check them out. Anything major?",
+      "createdAt": "2026-05-04T02:10:00.000Z",
+      "updatedAt": "2026-05-04T02:10:00.000Z"
+    },
+    {
+      "_id": "m_009",
+      "chat": "c_002",
+      "sender": { "_id": "u_003", "name": "Jordan Lee", "email": "jordan.lee@email.com", "avatar": "https://i.pravatar.cc/150?u=jordan_lee" },
+      "text": "The navigation was reworked. Much cleaner now. Also added skeleton screens.",
+      "createdAt": "2026-05-04T02:15:00.000Z",
+      "updatedAt": "2026-05-04T02:15:00.000Z"
+    },
+    {
+      "_id": "m_010",
+      "chat": "c_002",
+      "sender": { "_id": "u_001", "name": "Alex Morgan", "email": "alex.morgan@email.com", "avatar": "https://i.pravatar.cc/150?u=alex_morgan" },
+      "text": "Skeleton screens are a great touch. I'll start implementing them today.",
+      "createdAt": "2026-05-04T02:25:00.000Z",
+      "updatedAt": "2026-05-04T02:25:00.000Z"
+    },
+    {
+      "_id": "m_011",
+      "chat": "c_002",
+      "sender": { "_id": "u_003", "name": "Jordan Lee", "email": "jordan.lee@email.com", "avatar": "https://i.pravatar.cc/150?u=jordan_lee" },
+      "text": "Cool. I'll handle the bottom sheet component. Let me know if you need the tokens.",
+      "createdAt": "2026-05-04T03:00:00.000Z",
+      "updatedAt": "2026-05-04T03:00:00.000Z"
+    },
+    {
+      "_id": "m_012",
+      "chat": "c_002",
+      "sender": { "_id": "u_003", "name": "Jordan Lee", "email": "jordan.lee@email.com", "avatar": "https://i.pravatar.cc/150?u=jordan_lee" },
+      "text": "I pushed the PR, can you review when you get a chance?",
+      "createdAt": "2026-05-04T03:30:00.000Z",
+      "updatedAt": "2026-05-04T03:30:00.000Z"
+    }
+  ],
+  "c_003": [
+    {
+      "_id": "m_013",
+      "chat": "c_003",
+      "sender": { "_id": "u_001", "name": "Alex Morgan", "email": "alex.morgan@email.com", "avatar": "https://i.pravatar.cc/150?u=alex_morgan" },
+      "text": "Elena, I've been working on the new color palette for the app",
+      "createdAt": "2026-05-03T21:00:00.000Z",
+      "updatedAt": "2026-05-03T21:00:00.000Z"
+    },
+    {
+      "_id": "m_014",
+      "chat": "c_003",
+      "sender": { "_id": "u_004", "name": "Elena Vasquez", "email": "elena.vasquez@email.com", "avatar": "https://i.pravatar.cc/150?u=elena_vasquez" },
+      "text": "Oh nice! What direction are you going?",
+      "createdAt": "2026-05-03T21:10:00.000Z",
+      "updatedAt": "2026-05-03T21:10:00.000Z"
+    },
+    {
+      "_id": "m_015",
+      "chat": "c_003",
+      "sender": { "_id": "u_001", "name": "Alex Morgan", "email": "alex.morgan@email.com", "avatar": "https://i.pravatar.cc/150?u=alex_morgan" },
+      "text": "More muted tones with teal accents. Moving away from the warm orange vibe.",
+      "createdAt": "2026-05-03T21:20:00.000Z",
+      "updatedAt": "2026-05-03T21:20:00.000Z"
+    },
+    {
+      "_id": "m_016",
+      "chat": "c_003",
+      "sender": { "_id": "u_004", "name": "Elena Vasquez", "email": "elena.vasquez@email.com", "avatar": "https://i.pravatar.cc/150?u=elena_vasquez" },
+      "text": "That could work really well. Send me some swatches when you're ready!",
+      "createdAt": "2026-05-03T21:40:00.000Z",
+      "updatedAt": "2026-05-03T21:40:00.000Z"
+    },
+    {
+      "_id": "m_017",
+      "chat": "c_003",
+      "sender": { "_id": "u_004", "name": "Elena Vasquez", "email": "elena.vasquez@email.com", "avatar": "https://i.pravatar.cc/150?u=elena_vasquez" },
+      "text": "Actually, can you also update the typography tokens?",
+      "createdAt": "2026-05-03T22:00:00.000Z",
+      "updatedAt": "2026-05-03T22:00:00.000Z"
+    },
+    {
+      "_id": "m_018",
+      "chat": "c_003",
+      "sender": { "_id": "u_001", "name": "Alex Morgan", "email": "alex.morgan@email.com", "avatar": "https://i.pravatar.cc/150?u=alex_morgan" },
+      "text": "The design mockups look amazing! Love the new color scheme 🎨",
+      "createdAt": "2026-05-03T22:15:00.000Z",
+      "updatedAt": "2026-05-03T22:15:00.000Z"
+    }
+  ],
+  "c_004": [
+    {
+      "_id": "m_019",
+      "chat": "c_004",
+      "sender": { "_id": "u_005", "name": "Marcus Chen", "email": "marcus.chen@email.com", "avatar": "https://i.pravatar.cc/150?u=marcus_chen" },
+      "text": "Quick question — are we using React Query v5 or v4?",
+      "createdAt": "2026-05-03T17:00:00.000Z",
+      "updatedAt": "2026-05-03T17:00:00.000Z"
+    },
+    {
+      "_id": "m_020",
+      "chat": "c_004",
+      "sender": { "_id": "u_001", "name": "Alex Morgan", "email": "alex.morgan@email.com", "avatar": "https://i.pravatar.cc/150?u=alex_morgan" },
+      "text": "v5, the latest. Already configured in the project.",
+      "createdAt": "2026-05-03T17:10:00.000Z",
+      "updatedAt": "2026-05-03T17:10:00.000Z"
+    },
+    {
+      "_id": "m_021",
+      "chat": "c_004",
+      "sender": { "_id": "u_005", "name": "Marcus Chen", "email": "marcus.chen@email.com", "avatar": "https://i.pravatar.cc/150?u=marcus_chen" },
+      "text": "Perfect. I need to refactor the mutation hooks. The old pattern was clunky.",
+      "createdAt": "2026-05-03T17:30:00.000Z",
+      "updatedAt": "2026-05-03T17:30:00.000Z"
+    },
+    {
+      "_id": "m_022",
+      "chat": "c_004",
+      "sender": { "_id": "u_001", "name": "Alex Morgan", "email": "alex.morgan@email.com", "avatar": "https://i.pravatar.cc/150?u=alex_morgan" },
+      "text": "Agreed. Let me know if you need help with the cache invalidation logic.",
+      "createdAt": "2026-05-03T18:00:00.000Z",
+      "updatedAt": "2026-05-03T18:00:00.000Z"
+    },
+    {
+      "_id": "m_023",
+      "chat": "c_004",
+      "sender": { "_id": "u_001", "name": "Alex Morgan", "email": "alex.morgan@email.com", "avatar": "https://i.pravatar.cc/150?u=alex_morgan" },
+      "text": "Also, don't forget the standup at 3pm.",
+      "createdAt": "2026-05-03T18:30:00.000Z",
+      "updatedAt": "2026-05-03T18:30:00.000Z"
+    },
+    {
+      "_id": "m_024",
+      "chat": "c_004",
+      "sender": { "_id": "u_005", "name": "Marcus Chen", "email": "marcus.chen@email.com", "avatar": "https://i.pravatar.cc/150?u=marcus_chen" },
+      "text": "See you at the standup!",
+      "createdAt": "2026-05-03T18:45:00.000Z",
+      "updatedAt": "2026-05-03T18:45:00.000Z"
+    }
+  ],
+  "c_005": [
+    {
+      "_id": "m_025",
+      "chat": "c_005",
+      "sender": { "_id": "u_006", "name": "Olivia Brooks", "email": "olivia.brooks@email.com", "avatar": "https://i.pravatar.cc/150?u=olivia_brooks" },
+      "text": "Hey Alex! I started on the onboarding screens today",
+      "createdAt": "2026-05-03T12:00:00.000Z",
+      "updatedAt": "2026-05-03T12:00:00.000Z"
+    },
+    {
+      "_id": "m_026",
+      "chat": "c_005",
+      "sender": { "_id": "u_001", "name": "Alex Morgan", "email": "alex.morgan@email.com", "avatar": "https://i.pravatar.cc/150?u=alex_morgan" },
+      "text": "Awesome! Are you following the Figma spec?",
+      "createdAt": "2026-05-03T12:15:00.000Z",
+      "updatedAt": "2026-05-03T12:15:00.000Z"
+    },
+    {
+      "_id": "m_027",
+      "chat": "c_005",
+      "sender": { "_id": "u_006", "name": "Olivia Brooks", "email": "olivia.brooks@email.com", "avatar": "https://i.pravatar.cc/150?u=olivia_brooks" },
+      "text": "Yep, page by page. The swipe animations are tricky though.",
+      "createdAt": "2026-05-03T12:30:00.000Z",
+      "updatedAt": "2026-05-03T12:30:00.000Z"
+    },
+    {
+      "_id": "m_028",
+      "chat": "c_005",
+      "sender": { "_id": "u_001", "name": "Alex Morgan", "email": "alex.morgan@email.com", "avatar": "https://i.pravatar.cc/150?u=alex_morgan" },
+      "text": "Try using react-native-reanimated for those. Way smoother than Animated API.",
+      "createdAt": "2026-05-03T13:00:00.000Z",
+      "updatedAt": "2026-05-03T13:00:00.000Z"
+    },
+    {
+      "_id": "m_029",
+      "chat": "c_005",
+      "sender": { "_id": "u_001", "name": "Alex Morgan", "email": "alex.morgan@email.com", "avatar": "https://i.pravatar.cc/150?u=alex_morgan" },
+      "text": "I can share some code snippets if that helps",
+      "createdAt": "2026-05-03T13:45:00.000Z",
+      "updatedAt": "2026-05-03T13:45:00.000Z"
+    },
+    {
+      "_id": "m_030",
+      "chat": "c_005",
+      "sender": { "_id": "u_006", "name": "Olivia Brooks", "email": "olivia.brooks@email.com", "avatar": "https://i.pravatar.cc/150?u=olivia_brooks" },
+      "text": "Just finished the onboarding flow, turned out really clean",
+      "createdAt": "2026-05-03T14:20:00.000Z",
+      "updatedAt": "2026-05-03T14:20:00.000Z"
+    }
+  ]
+}

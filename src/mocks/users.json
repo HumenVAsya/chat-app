@@ -1,0 +1,50 @@
+[
+  {
+    "_id": "u_001",
+    "name": "Alex Morgan",
+    "email": "alex.morgan@email.com",
+    "avatar": "https://i.pravatar.cc/150?u=alex_morgan"
+  },
+  {
+    "_id": "u_002",
+    "name": "Samira Patel",
+    "email": "samira.patel@email.com",
+    "avatar": "https://i.pravatar.cc/150?u=samira_patel"
+  },
+  {
+    "_id": "u_003",
+    "name": "Jordan Lee",
+    "email": "jordan.lee@email.com",
+    "avatar": "https://i.pravatar.cc/150?u=jordan_lee"
+  },
+  {
+    "_id": "u_004",
+    "name": "Elena Vasquez",
+    "email": "elena.vasquez@email.com",
+    "avatar": "https://i.pravatar.cc/150?u=elena_vasquez"
+  },
+  {
+    "_id": "u_005",
+    "name": "Marcus Chen",
+    "email": "marcus.chen@email.com",
+    "avatar": "https://i.pravatar.cc/150?u=marcus_chen"
+  },
+  {
+    "_id": "u_006",
+    "name": "Olivia Brooks",
+    "email": "olivia.brooks@email.com",
+    "avatar": "https://i.pravatar.cc/150?u=olivia_brooks"
+  },
+  {
+    "_id": "u_007",
+    "name": "Liam Nakamura",
+    "email": "liam.nakamura@email.com",
+    "avatar": "https://i.pravatar.cc/150?u=liam_nakamura"
+  },
+  {
+    "_id": "u_008",
+    "name": "Sophie Dubois",
+    "email": "sophie.dubois@email.com",
+    "avatar": "https://i.pravatar.cc/150?u=sophie_dubois"
+  }
+]
