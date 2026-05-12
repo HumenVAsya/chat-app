@@ -1,25 +1,6 @@
 # Whisper — Frontend-only React Native Chat UI
 
-![App Demo on iPhone 12 Pro](link-to-your-gif)
 
-## Overview
-
-A polished, portfolio-ready chat application UI built with **React Native** and **Expo**. This project was originally a tutorial-based chat app connected to a live backend with authentication, WebSockets, and database integration. It has been completely refactored into a **self-contained, frontend-only prototype** that runs without any server dependencies.
-
-### What was done
-
-| Area | Before | After |
-|------|--------|-------|
-| **Auth** | Clerk OAuth (Google, Apple) | Removed — app boots directly into the main UI |
-| **Backend** | Express + MongoDB REST API | Mock API layer (`src/mocks/`) with simulated latency |
-| **Real-time** | Socket.IO WebSockets | Zustand store with simulated typing indicators & bot replies |
-| **Monitoring** | Sentry crash reporting | Removed entirely |
-| **HTTP Client** | Axios with auth interceptors | Replaced by local mock service |
-| **Types** | Partial TypeScript | Full TypeScript with strict types for all entities & props |
-| **Architecture** | Flat structure (tutorial-style) | Clean `src/` directory with `components`, `hooks`, `store`, `mocks`, `types` |
-| **UI/UX** | Warm orange palette (`#F4A261`) | Modern teal/emerald palette (`#6EE7B7`) with darker surfaces |
-
-## Tech Stack
 
 - **React Native** `0.81` + **Expo** `SDK 54`
 - **TypeScript** (strict mode)
